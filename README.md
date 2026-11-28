@@ -83,7 +83,7 @@ Applied ML symptom-to-condition prediction tool combining **`LogisticRegression`
 ## Engineering Experience
 
 - **Embedded Engineer Intern** — *Milieu Global Pvt. Ltd.* (Jan 2026 – Present, Hyderabad)  
-  Developed multi-node ESP32 + `433 MHz` LoRa gas-monitoring firmware, `TCA9548A` I2C-multiplexed and SPI sensor acquisition pipelines (`BME680`, `SCD41`, `O2`, `ADS1115`), GSM (`SIM800`) MQTT cloud telemetry, Wi-Fi AP threshold configuration, and EasyEDA schematic/PCB prototyping.
+  Developed multi-node ` LoRa gas-monitoring firmware,OTA styles NVS configuration,  I2C-multiplexed and SPI sensor acquisition pipelines  MQTT cloud telemetry, Wi-Fi AP threshold configuration, and EasyEDA schematic/PCB prototyping.
 - **Product Engineer Intern** — *Hasol Energy Pvt. Ltd.* (Jun 2025 – Sep 2025, Hyderabad)  
   Developed Embedded C firmware for a dual-axis solar tracker covering PWM motor control, real-time monitoring, and field performance analysis to refine tracking control algorithms.
 
