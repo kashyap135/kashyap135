@@ -1,4 +1,4 @@
-# G. Saran Kashyap Godavarti
+#  Saran Kashyap 
 
 **Electronics & Instrumentation Engineering Undergraduate** · **VNR Vignana Jyothi Institute of Engineering and Technology** (Expected 2027)  
 **Minor:** Artificial Intelligence and Machine Learning
